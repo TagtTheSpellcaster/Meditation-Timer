@@ -142,8 +142,10 @@
     .timer-display {
       position: relative;
       width: 260px;
-      cursor: pointer;
       height: 260px;
+      border-radius: 50%;
+      clip-path: circle(50%);
+      cursor: pointer;
       margin: 10px 0;
       display: flex;
       align-items: center;
@@ -377,7 +379,7 @@
     <header>
       <h1>
         Timer Meditazione
-        <span class="version-pill">v1.4.3</span>
+        <span class="version-pill">v1.4.2</span>
       </h1>
       <div class="subtitle">Presenza e Pace Interiore</div>
       <div id="statsBadge" class="badge">Totale meditato: 0h 0m</div>
