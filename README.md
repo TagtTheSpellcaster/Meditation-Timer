@@ -1,6 +1,6 @@
 # Meditation Timer 🧘‍♂️
 
-![Version](https://img.shields.io/badge/version-1.1.1-blue.svg)
+![Version](https://img.shields.io/badge/version-1.4.3-blue.svg)
 ![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
 ![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-Active-brightgreen.svg)
 ![PWA Ready](https://img.shields.io/badge/PWA-Ready-orange.svg)
