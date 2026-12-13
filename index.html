@@ -142,6 +142,7 @@
     .timer-display {
       position: relative;
       width: 260px;
+      cursor: pointer;
       height: 260px;
       margin: 10px 0;
       display: flex;
@@ -395,7 +396,7 @@
     </div>
 
     <!-- Timer Concentrico Principale -->
-    <div class="timer-display">
+    <div class="timer-display" onclick="toggleTimer()" role="button" tabindex="0" aria-label="Avvia o metti in pausa il timer" onkeydown="if (event.key === 'Enter' || event.key === ' ') { event.preventDefault(); toggleTimer(); }">
       <svg class="progress-ring" width="250" height="250">
         <circle class="progress-ring-circle" id="progressRing" stroke-width="4" fill="transparent" r="115" cx="125" cy="125"/>
       </svg>
